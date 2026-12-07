@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { Combos, COMBOS_TOTAL } from "./Combos";
 import { Combos2, COMBOS2_TOTAL } from "./Combos2";
+import { Combos3, COMBOS3_TOTAL } from "./Combos3";
 import { Reel, TOTAL } from "./Reel";
 
 export const RemotionRoot: React.FC = () => (
@@ -8,5 +9,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BlinkReel" component={Reel} durationInFrames={TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="CombosReel" component={Combos} durationInFrames={COMBOS_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="CombosReel2" component={Combos2} durationInFrames={COMBOS2_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="CombosReel3" component={Combos3} durationInFrames={COMBOS3_TOTAL} fps={30} width={1080} height={1920} />
   </>
 );
