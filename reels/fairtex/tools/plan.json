@@ -1,0 +1,61 @@
+{
+ "fps": 30,
+ "opener": {
+  "src": "2558",
+  "a": 115.62,
+  "b": 116.6
+ },
+ "replay": {
+  "src": "2558",
+  "a": 116.0,
+  "b": 116.575,
+  "rate": 0.25,
+  "hits_visual": [
+   116.167,
+   116.283
+  ],
+  "note": "2 body shots visibly landing (frame-checked at 120fps); 115.97 audio onset was the trainer's pad, not a strike",
+  "hit_frames": [
+   20,
+   34
+  ]
+ },
+ "combos": [
+  {
+   "src": "2559",
+   "a": 60.45,
+   "b": 63.1,
+   "note": "kick + punches"
+  },
+  {
+   "src": "2560",
+   "a": 104.45,
+   "b": 106.7,
+   "note": "punches > knee"
+  },
+  {
+   "src": "2558",
+   "a": 46.2,
+   "b": 48.45,
+   "note": "close hooks/uppercuts > knee"
+  },
+  {
+   "src": "2562",
+   "a": 61.1,
+   "b": 63.2,
+   "note": "punch combo"
+  },
+  {
+   "src": "2561",
+   "a": 127.6,
+   "b": 129.5,
+   "note": "kicks"
+  }
+ ],
+ "bridge": {
+  "src": "2558",
+  "a": 115.3,
+  "b": 115.62,
+  "note": "same shot right before the opener -> seamless loop"
+ }
+}
