@@ -1,9 +1,9 @@
 [
  {
-  "name": "GFN elbow entry in the corner (opener)",
-  "src": "G1000",
-  "start": 52.0,
-  "end": 53.8
+  "name": "GFN flying knee knockdown (opener)",
+  "src": "G1614",
+  "start": 26.5,
+  "end": 29.8
  },
  {
   "name": "GFN head kick",
@@ -12,10 +12,10 @@
   "end": 20.7
  },
  {
-  "name": "GFN pressure combo",
-  "src": "G1614",
-  "start": 34.4,
-  "end": 37.4
+  "name": "GFN elbow entry in the corner",
+  "src": "G1000",
+  "start": 52.0,
+  "end": 53.8
  },
  {
   "name": "GFN corner onslaught",
@@ -136,12 +136,6 @@
   "src": "PR2",
   "start": 5.8,
   "end": 6.9
- },
- {
-  "name": "GFN flying knee knockdown",
-  "src": "G1614",
-  "start": 26.5,
-  "end": 29.8
  },
  {
   "name": "Israel 2017: kick",

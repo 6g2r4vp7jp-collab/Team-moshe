@@ -6,7 +6,7 @@ rows, t = [], 0
 for i, c in enumerate(e):
     n = round((c["end"] - c["start"]) / c.get("speed", 1) * 30)
     rows.append((i, c, t, n)); t += n
-END = 160
+END = 75
 def span(pred):
     s = [r for r in rows if pred(r[1])]
     return s[0][2], s[-1][2] + s[-1][3]

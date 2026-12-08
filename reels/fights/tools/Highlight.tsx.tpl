@@ -72,30 +72,33 @@ const EndCard: React.FC = () => {
   );
 };
 
+const FadeOut: React.FC = () => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ backgroundColor: "black", opacity: interpolate(f, [0, 11], [0, 1], { extrapolateRight: "clamp" }) }} />;
+};
+
 export const Highlight: React.FC = () => {
   const { fps } = useVideoConfig();
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       <Series>
-/*SEQS*/
-        <Series.Sequence name="end card" durationInFrames={END}>
+        <Series.Sequence name="title card" durationInFrames={END}>
           <EndCard />
         </Series.Sequence>
+/*SEQS*/
       </Series>
-      <Sequence name="caption: intro" from={Math.round(0.5 * fps)} durationInFrames={Math.round(4.2 * fps)}>
-        <LowerThird top dur={Math.round(4.2 * fps)} lines={[
-          { text: "OR MOSHE  |  ISRAEL  |  75 KG  |  PRO RECORD 3–0", size: 44, weight: 900 },
-        ]} />
-      </Sequence>
-      <Sequence name="caption: World Games" from={/*WG_FROM*/ + 8} durationInFrames={/*WG_TO*/ - /*WG_FROM*/ - 8}>
+      <Sequence name="caption: World Games" from={END + /*WG_FROM*/ + 8} durationInFrames={/*WG_TO*/ - /*WG_FROM*/ - 8}>
         <LowerThird dur={/*WG_TO*/ - /*WG_FROM*/ - 8} lines={[
           { text: "WAKO WORLD GAMES CHAMPION", size: 44, weight: 900, color: GOLD },
         ]} />
       </Sequence>
-      <Sequence name="caption: titles" from={/*EU_FROM*/ + 6} durationInFrames={/*EU_TO*/ - /*EU_FROM*/ - 6}>
+      <Sequence name="caption: titles" from={END + /*EU_FROM*/ + 6} durationInFrames={/*EU_TO*/ - /*EU_FROM*/ - 6}>
         <LowerThird dur={/*EU_TO*/ - /*EU_FROM*/ - 6} lines={[
           { text: "2× EUROPEAN CHAMPION  |  3× WORLD SILVER MEDALIST", size: 40, weight: 900 },
         ]} />
+      </Sequence>
+      <Sequence name="fade out" from={HIGHLIGHT_TOTAL - 12}>
+        <FadeOut />
       </Sequence>
       <Audio src={staticFile("music.wav")} volume={(f) =>
         interpolate(f, [0, 6, HIGHLIGHT_TOTAL - 45, HIGHLIGHT_TOTAL], [0, 0.6, 0.6, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />

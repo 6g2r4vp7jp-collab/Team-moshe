@@ -10,8 +10,8 @@ loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-Black.otf"), weight
 loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-Bold.otf"), weight: "700" });
 loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-SemiBold.otf"), weight: "600" });
 
-const CLIPS_TOTAL = 2368;
-const END = 160;
+const CLIPS_TOTAL = 2278;
+const END = 75;
 export const HIGHLIGHT_TOTAL = CLIPS_TOTAL + END;
 const GOLD = "#E8B53C";
 
@@ -72,18 +72,26 @@ const EndCard: React.FC = () => {
   );
 };
 
+const FadeOut: React.FC = () => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ backgroundColor: "black", opacity: interpolate(f, [0, 11], [0, 1], { extrapolateRight: "clamp" }) }} />;
+};
+
 export const Highlight: React.FC = () => {
   const { fps } = useVideoConfig();
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       <Series>
-      <Series.Sequence name="00 GFN elbow entry in the corner (opener)" durationInFrames={54}>
+        <Series.Sequence name="title card" durationInFrames={END}>
+          <EndCard />
+        </Series.Sequence>
+      <Series.Sequence name="00 GFN flying knee knockdown (opener)" durationInFrames={99}>
         <Clip src="clips/c00.mp4" replay={false} />
       </Series.Sequence>
       <Series.Sequence name="01 GFN head kick" durationInFrames={81}>
         <Clip src="clips/c01.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="02 GFN pressure combo" durationInFrames={90}>
+      <Series.Sequence name="02 GFN elbow entry in the corner" durationInFrames={54}>
         <Clip src="clips/c02.mp4" replay={false} />
       </Series.Sequence>
       <Series.Sequence name="03 GFN corner onslaught" durationInFrames={225}>
@@ -146,33 +154,25 @@ export const Highlight: React.FC = () => {
       <Series.Sequence name="22 Prague 2020: kick exchange" durationInFrames={33}>
         <Clip src="clips/c22.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="23 GFN flying knee knockdown" durationInFrames={99}>
+      <Series.Sequence name="23 Israel 2017: kick" durationInFrames={48}>
         <Clip src="clips/c23.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="24 Israel 2017: kick" durationInFrames={48}>
+      <Series.Sequence name="24 GFN knees + punch flurry (finale)" durationInFrames={159}>
         <Clip src="clips/c24.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="25 GFN knees + punch flurry (finale)" durationInFrames={159}>
-        <Clip src="clips/c25.mp4" replay={false} />
-      </Series.Sequence>
-        <Series.Sequence name="end card" durationInFrames={END}>
-          <EndCard />
-        </Series.Sequence>
       </Series>
-      <Sequence name="caption: intro" from={Math.round(0.5 * fps)} durationInFrames={Math.round(4.2 * fps)}>
-        <LowerThird top dur={Math.round(4.2 * fps)} lines={[
-          { text: "OR MOSHE  |  ISRAEL  |  75 KG  |  PRO RECORD 3–0", size: 44, weight: 900 },
-        ]} />
-      </Sequence>
-      <Sequence name="caption: World Games" from={868 + 8} durationInFrames={1102 - 868 - 8}>
-        <LowerThird dur={1102 - 868 - 8} lines={[
+      <Sequence name="caption: World Games" from={END + 877 + 8} durationInFrames={1111 - 877 - 8}>
+        <LowerThird dur={1111 - 877 - 8} lines={[
           { text: "WAKO WORLD GAMES CHAMPION", size: 44, weight: 900, color: GOLD },
         ]} />
       </Sequence>
-      <Sequence name="caption: titles" from={1102 + 6} durationInFrames={1318 - 1102 - 6}>
-        <LowerThird dur={1318 - 1102 - 6} lines={[
+      <Sequence name="caption: titles" from={END + 1111 + 6} durationInFrames={1327 - 1111 - 6}>
+        <LowerThird dur={1327 - 1111 - 6} lines={[
           { text: "2× EUROPEAN CHAMPION  |  3× WORLD SILVER MEDALIST", size: 40, weight: 900 },
         ]} />
+      </Sequence>
+      <Sequence name="fade out" from={HIGHLIGHT_TOTAL - 12}>
+        <FadeOut />
       </Sequence>
       <Audio src={staticFile("music.wav")} volume={(f) =>
         interpolate(f, [0, 6, HIGHLIGHT_TOTAL - 45, HIGHLIGHT_TOTAL], [0, 0.6, 0.6, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
