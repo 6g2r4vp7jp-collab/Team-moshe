@@ -1,0 +1,119 @@
+[
+ {
+  "name": "GFN flying knee knockdown (opener)",
+  "src": "G1614",
+  "start": 26.5,
+  "end": 29.8
+ },
+ {
+  "name": "replay: flying knee (slow)",
+  "src": "G1614",
+  "start": 26.85,
+  "end": 28.75,
+  "speed": 0.5
+ },
+ {
+  "name": "GFN head kick",
+  "src": "G1614",
+  "start": 18.0,
+  "end": 20.7
+ },
+ {
+  "name": "replay: head kick (slow)",
+  "src": "G1614",
+  "start": 19.05,
+  "end": 20.25,
+  "speed": 0.5
+ },
+ {
+  "name": "GFN pressure combo",
+  "src": "G1614",
+  "start": 34.4,
+  "end": 37.4
+ },
+ {
+  "name": "GFN corner onslaught",
+  "src": "G1614",
+  "start": 39.0,
+  "end": 46.5
+ },
+ {
+  "name": "GFN wide combo",
+  "src": "G1000",
+  "start": 42.2,
+  "end": 44.3
+ },
+ {
+  "name": "GFN R2 punches on ropes",
+  "src": "G1614",
+  "start": 2.3,
+  "end": 4.4
+ },
+ {
+  "name": "GFN close right hand",
+  "src": "G1000",
+  "start": 11.5,
+  "end": 14.2
+ },
+ {
+  "name": "GFN R1 jab exchange wide",
+  "src": "G1000",
+  "start": 4.6,
+  "end": 6.1
+ },
+ {
+  "name": "GFN corner punches",
+  "src": "G1000",
+  "start": 52.0,
+  "end": 53.8
+ },
+ {
+  "name": "World Games: pressure at ropes",
+  "src": "WG63",
+  "start": 0.0,
+  "end": 2.8
+ },
+ {
+  "name": "World Games final: lunge punch",
+  "src": "WGd",
+  "start": 0.3,
+  "end": 1.6
+ },
+ {
+  "name": "World Games final: blitz",
+  "src": "WGc",
+  "start": 8.2,
+  "end": 10.0
+ },
+ {
+  "name": "World Games final: hand raised",
+  "src": "WGc",
+  "start": 13.0,
+  "end": 14.9
+ },
+ {
+  "name": "Europeans 2021: pins him on ropes",
+  "src": "EU",
+  "start": 5.6,
+  "end": 9.0
+ },
+ {
+  "name": "Prague 2020: punches + kick + knee",
+  "src": "PR",
+  "start": 4.3,
+  "end": 6.8
+ },
+ {
+  "name": "GFN knees + punch flurry (finale)",
+  "src": "G1000",
+  "start": 46.6,
+  "end": 51.9
+ },
+ {
+  "name": "replay: final punches (slow)",
+  "src": "G1000",
+  "start": 50.4,
+  "end": 51.9,
+  "speed": 0.5
+ }
+]
