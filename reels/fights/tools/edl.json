@@ -19,13 +19,6 @@
   "end": 20.7
  },
  {
-  "name": "replay: head kick (slow)",
-  "src": "G1614",
-  "start": 19.05,
-  "end": 20.25,
-  "speed": 0.5
- },
- {
   "name": "GFN pressure combo",
   "src": "G1614",
   "start": 34.4,
@@ -46,8 +39,8 @@
  {
   "name": "GFN R2 punches on ropes",
   "src": "G1614",
-  "start": 2.3,
-  "end": 4.4
+  "start": 2.55,
+  "end": 4.55
  },
  {
   "name": "GFN close right hand",
@@ -60,12 +53,6 @@
   "src": "G1000",
   "start": 4.6,
   "end": 6.1
- },
- {
-  "name": "GFN corner punches",
-  "src": "G1000",
-  "start": 52.0,
-  "end": 53.8
  },
  {
   "name": "World Games: pressure at ropes",
@@ -98,22 +85,69 @@
   "end": 9.0
  },
  {
+  "name": "Europeans 2023: kick + punches + knee",
+  "src": "EU23a",
+  "start": 0.6,
+  "end": 4.4
+ },
+ {
+  "name": "Europeans 2023: kicks",
+  "src": "EU23b",
+  "start": 0.9,
+  "end": 2.9
+ },
+ {
+  "name": "2023: kicks + sweep",
+  "src": "EU23c",
+  "start": 0.6,
+  "end": 5.2
+ },
+ {
+  "name": "2025: punch drives him to ropes",
+  "src": "IL25",
+  "start": 1.5,
+  "end": 3.2
+ },
+ {
+  "name": "2025: pressure to ropes - knockdown",
+  "src": "IL25",
+  "start": 6.8,
+  "end": 11.7
+ },
+ {
+  "name": "World GP 2020: corner pressure + count",
+  "src": "GP20",
+  "start": 0.0,
+  "end": 8.0
+ },
+ {
   "name": "Prague 2020: punches + kick + knee",
   "src": "PR",
   "start": 4.3,
   "end": 6.8
  },
  {
+  "name": "Prague 2020: kick exchange",
+  "src": "PR2",
+  "start": 5.8,
+  "end": 6.9
+ },
+ {
+  "name": "Israel 2017: kick",
+  "src": "IL17",
+  "start": 0.0,
+  "end": 1.6
+ },
+ {
+  "name": "GFN corner punches",
+  "src": "G1000",
+  "start": 52.0,
+  "end": 53.8
+ },
+ {
   "name": "GFN knees + punch flurry (finale)",
   "src": "G1000",
   "start": 46.6,
   "end": 51.9
- },
- {
-  "name": "replay: final punches (slow)",
-  "src": "G1000",
-  "start": 50.4,
-  "end": 51.9,
-  "speed": 0.5
  }
 ]

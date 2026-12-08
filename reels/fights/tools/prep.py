@@ -11,7 +11,11 @@ PR = "1444:812:186:0"       # Prague 2020 broadcast
 EDL = json.load(open(os.path.join(os.path.dirname(__file__), "edl.json")))
 SRC = {"G1000": ("SR_2026-11-08_1000.mp4", G1000), "G1614": ("SR_2026-11-08_1614.mp4", G1614),
        "WG63": ("RPR1657863961.mp4", WG), "WGc": ("RPR1658089749_c.mp4", WG), "WGd": ("RPR1658089749_d.mov", WG),
-       "EU": ("RPR1634737510_b.mov", EU), "PR": ("RPR1606732711.mp4", PR)}
+       "EU": ("RPR1634737510_b.mov", EU), "PR": ("RPR1606732711.mp4", PR),
+       "EU23a": ("RPR1676216705_b.mov", "1576:888:172:0"), "EU23b": ("RPR1676216477.mov", "1576:888:172:0"),
+       "EU23c": ("RPR1676472202.mov", "1576:888:172:0"), "IL25": ("SR_2025-01-30_c.mov", "886:498:0:240"),
+       "GP20": ("f49b8c0f.mov", "455:256:100:0"), "PR2": ("b314be22.mp4", "714:400:68:0"),
+       "IL17": ("RPR1716823314.mp4", "1576:886:172:0")}
 os.makedirs(OUT, exist_ok=True)
 for i, c in enumerate(EDL):
     f, crop = SRC[c["src"]]

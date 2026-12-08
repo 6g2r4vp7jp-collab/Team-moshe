@@ -11,7 +11,7 @@ def span(pred):
     s = [r for r in rows if pred(r[1])]
     return s[0][2], s[-1][2] + s[-1][3]
 wg = span(lambda c: c["src"].startswith("WG"))
-eu = span(lambda c: c["src"] in ("EU", "PR"))
+eu = span(lambda c: c["src"] in ("EU", "EU23a"))
 seqs = "\n".join(
     f'      <Series.Sequence name="{i:02d} {c["name"]}" durationInFrames={{{n}}}>\n'
     f'        <Clip src="clips/c{i:02d}.mp4" replay={{{"true" if c.get("speed",1)!=1 else "false"}}} />\n'
