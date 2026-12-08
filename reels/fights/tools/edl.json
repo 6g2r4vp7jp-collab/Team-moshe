@@ -114,6 +114,36 @@
   "end": 3.2
  },
  {
+  "name": "2025: punch combo forward",
+  "src": "IL25a1",
+  "start": 1.4,
+  "end": 3.1
+ },
+ {
+  "name": "2025: punches into the corner",
+  "src": "IL25a2",
+  "start": 5.3,
+  "end": 6.75
+ },
+ {
+  "name": "2025: attack at the ropes",
+  "src": "IL25b1",
+  "start": 1.0,
+  "end": 2.8
+ },
+ {
+  "name": "2025: kick",
+  "src": "IL25d1",
+  "start": 3.2,
+  "end": 4.05
+ },
+ {
+  "name": "2025: punch + clinch knees",
+  "src": "IL25d2",
+  "start": 7.6,
+  "end": 9.7
+ },
+ {
   "name": "2025: pressure to ropes - knockdown",
   "src": "IL25",
   "start": 6.8,

@@ -10,7 +10,7 @@ loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-Black.otf"), weight
 loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-Bold.otf"), weight: "700" });
 loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-SemiBold.otf"), weight: "600" });
 
-const CLIPS_TOTAL = 2278;
+const CLIPS_TOTAL = 2515;
 const END = 75;
 export const HIGHLIGHT_TOTAL = CLIPS_TOTAL + END;
 const GOLD = "#E8B53C";
@@ -142,23 +142,38 @@ export const Highlight: React.FC = () => {
       <Series.Sequence name="18 2025: punch drives him to ropes" durationInFrames={51}>
         <Clip src="clips/c18.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="19 2025: pressure to ropes - knockdown" durationInFrames={147}>
+      <Series.Sequence name="19 2025: punch combo forward" durationInFrames={51}>
         <Clip src="clips/c19.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="20 World GP 2020: corner pressure + count" durationInFrames={240}>
+      <Series.Sequence name="20 2025: punches into the corner" durationInFrames={44}>
         <Clip src="clips/c20.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="21 Prague 2020: punches + kick + knee" durationInFrames={75}>
+      <Series.Sequence name="21 2025: attack at the ropes" durationInFrames={54}>
         <Clip src="clips/c21.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="22 Prague 2020: kick exchange" durationInFrames={33}>
+      <Series.Sequence name="22 2025: kick" durationInFrames={25}>
         <Clip src="clips/c22.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="23 Israel 2017: kick" durationInFrames={48}>
+      <Series.Sequence name="23 2025: punch + clinch knees" durationInFrames={63}>
         <Clip src="clips/c23.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="24 GFN knees + punch flurry (finale)" durationInFrames={159}>
+      <Series.Sequence name="24 2025: pressure to ropes - knockdown" durationInFrames={147}>
         <Clip src="clips/c24.mp4" replay={false} />
+      </Series.Sequence>
+      <Series.Sequence name="25 World GP 2020: corner pressure + count" durationInFrames={240}>
+        <Clip src="clips/c25.mp4" replay={false} />
+      </Series.Sequence>
+      <Series.Sequence name="26 Prague 2020: punches + kick + knee" durationInFrames={75}>
+        <Clip src="clips/c26.mp4" replay={false} />
+      </Series.Sequence>
+      <Series.Sequence name="27 Prague 2020: kick exchange" durationInFrames={33}>
+        <Clip src="clips/c27.mp4" replay={false} />
+      </Series.Sequence>
+      <Series.Sequence name="28 Israel 2017: kick" durationInFrames={48}>
+        <Clip src="clips/c28.mp4" replay={false} />
+      </Series.Sequence>
+      <Series.Sequence name="29 GFN knees + punch flurry (finale)" durationInFrames={159}>
+        <Clip src="clips/c29.mp4" replay={false} />
       </Series.Sequence>
       </Series>
       <Sequence name="caption: World Games" from={END + 877 + 8} durationInFrames={1111 - 877 - 8}>
