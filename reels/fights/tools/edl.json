@@ -1,16 +1,9 @@
 [
  {
-  "name": "GFN flying knee knockdown (opener)",
-  "src": "G1614",
-  "start": 26.5,
-  "end": 29.8
- },
- {
-  "name": "replay: flying knee (slow)",
-  "src": "G1614",
-  "start": 26.85,
-  "end": 28.75,
-  "speed": 0.5
+  "name": "GFN elbow entry in the corner (opener)",
+  "src": "G1000",
+  "start": 52.0,
+  "end": 53.8
  },
  {
   "name": "GFN head kick",
@@ -145,16 +138,16 @@
   "end": 6.9
  },
  {
+  "name": "GFN flying knee knockdown",
+  "src": "G1614",
+  "start": 26.5,
+  "end": 29.8
+ },
+ {
   "name": "Israel 2017: kick",
   "src": "IL17",
   "start": 0.0,
   "end": 1.6
- },
- {
-  "name": "GFN corner punches",
-  "src": "G1000",
-  "start": 52.0,
-  "end": 53.8
  },
  {
   "name": "GFN knees + punch flurry (finale)",

@@ -10,7 +10,7 @@ loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-Black.otf"), weight
 loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-Bold.otf"), weight: "700" });
 loadFont({ family: FONT, url: staticFile("fonts/InterDisplay-SemiBold.otf"), weight: "600" });
 
-const CLIPS_TOTAL = 2482;
+const CLIPS_TOTAL = 2368;
 const END = 160;
 export const HIGHLIGHT_TOTAL = CLIPS_TOTAL + END;
 const GOLD = "#E8B53C";
@@ -77,86 +77,83 @@ export const Highlight: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       <Series>
-      <Series.Sequence name="00 GFN flying knee knockdown (opener)" durationInFrames={99}>
+      <Series.Sequence name="00 GFN elbow entry in the corner (opener)" durationInFrames={54}>
         <Clip src="clips/c00.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="01 replay: flying knee (slow)" durationInFrames={114}>
-        <Clip src="clips/c01.mp4" replay={true} />
+      <Series.Sequence name="01 GFN head kick" durationInFrames={81}>
+        <Clip src="clips/c01.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="02 GFN head kick" durationInFrames={81}>
+      <Series.Sequence name="02 GFN pressure combo" durationInFrames={90}>
         <Clip src="clips/c02.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="03 GFN pressure combo" durationInFrames={90}>
+      <Series.Sequence name="03 GFN corner onslaught" durationInFrames={225}>
         <Clip src="clips/c03.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="04 GFN corner onslaught" durationInFrames={225}>
+      <Series.Sequence name="04 GFN wide combo" durationInFrames={63}>
         <Clip src="clips/c04.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="05 GFN wide combo" durationInFrames={63}>
+      <Series.Sequence name="05 GFN R2 punches on ropes" durationInFrames={60}>
         <Clip src="clips/c05.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="06 GFN R2 punches on ropes" durationInFrames={60}>
+      <Series.Sequence name="06 GFN close right hand" durationInFrames={81}>
         <Clip src="clips/c06.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="07 GFN close right hand" durationInFrames={81}>
+      <Series.Sequence name="07 GFN R1 jab exchange wide" durationInFrames={45}>
         <Clip src="clips/c07.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="08 GFN R1 jab exchange wide" durationInFrames={45}>
+      <Series.Sequence name="08 GFC 2024: kick then punch-kick knockout" durationInFrames={118}>
         <Clip src="clips/c08.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="09 GFC 2024: kick then punch-kick knockout" durationInFrames={118}>
+      <Series.Sequence name="09 GFC 2024: kick in the corner" durationInFrames={51}>
         <Clip src="clips/c09.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="10 GFC 2024: kick in the corner" durationInFrames={51}>
+      <Series.Sequence name="10 World Games: pressure at ropes" durationInFrames={84}>
         <Clip src="clips/c10.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="11 World Games: pressure at ropes" durationInFrames={84}>
+      <Series.Sequence name="11 World Games final: lunge punch" durationInFrames={39}>
         <Clip src="clips/c11.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="12 World Games final: lunge punch" durationInFrames={39}>
+      <Series.Sequence name="12 World Games final: blitz" durationInFrames={54}>
         <Clip src="clips/c12.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="13 World Games final: blitz" durationInFrames={54}>
+      <Series.Sequence name="13 World Games final: hand raised" durationInFrames={57}>
         <Clip src="clips/c13.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="14 World Games final: hand raised" durationInFrames={57}>
+      <Series.Sequence name="14 Europeans 2021: pins him on ropes" durationInFrames={102}>
         <Clip src="clips/c14.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="15 Europeans 2021: pins him on ropes" durationInFrames={102}>
+      <Series.Sequence name="15 Europeans 2023: kick + punches + knee" durationInFrames={114}>
         <Clip src="clips/c15.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="16 Europeans 2023: kick + punches + knee" durationInFrames={114}>
+      <Series.Sequence name="16 Europeans 2023: kicks" durationInFrames={60}>
         <Clip src="clips/c16.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="17 Europeans 2023: kicks" durationInFrames={60}>
+      <Series.Sequence name="17 2023: kicks + sweep" durationInFrames={138}>
         <Clip src="clips/c17.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="18 2023: kicks + sweep" durationInFrames={138}>
+      <Series.Sequence name="18 2025: punch drives him to ropes" durationInFrames={51}>
         <Clip src="clips/c18.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="19 2025: punch drives him to ropes" durationInFrames={51}>
+      <Series.Sequence name="19 2025: pressure to ropes - knockdown" durationInFrames={147}>
         <Clip src="clips/c19.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="20 2025: pressure to ropes - knockdown" durationInFrames={147}>
+      <Series.Sequence name="20 World GP 2020: corner pressure + count" durationInFrames={240}>
         <Clip src="clips/c20.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="21 World GP 2020: corner pressure + count" durationInFrames={240}>
+      <Series.Sequence name="21 Prague 2020: punches + kick + knee" durationInFrames={75}>
         <Clip src="clips/c21.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="22 Prague 2020: punches + kick + knee" durationInFrames={75}>
+      <Series.Sequence name="22 Prague 2020: kick exchange" durationInFrames={33}>
         <Clip src="clips/c22.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="23 Prague 2020: kick exchange" durationInFrames={33}>
+      <Series.Sequence name="23 GFN flying knee knockdown" durationInFrames={99}>
         <Clip src="clips/c23.mp4" replay={false} />
       </Series.Sequence>
       <Series.Sequence name="24 Israel 2017: kick" durationInFrames={48}>
         <Clip src="clips/c24.mp4" replay={false} />
       </Series.Sequence>
-      <Series.Sequence name="25 GFN corner punches" durationInFrames={54}>
+      <Series.Sequence name="25 GFN knees + punch flurry (finale)" durationInFrames={159}>
         <Clip src="clips/c25.mp4" replay={false} />
-      </Series.Sequence>
-      <Series.Sequence name="26 GFN knees + punch flurry (finale)" durationInFrames={159}>
-        <Clip src="clips/c26.mp4" replay={false} />
       </Series.Sequence>
         <Series.Sequence name="end card" durationInFrames={END}>
           <EndCard />
@@ -167,13 +164,13 @@ export const Highlight: React.FC = () => {
           { text: "OR MOSHE  |  ISRAEL  |  75 KG  |  PRO RECORD 3–0", size: 44, weight: 900 },
         ]} />
       </Sequence>
-      <Sequence name="caption: World Games" from={1027 + 8} durationInFrames={1261 - 1027 - 8}>
-        <LowerThird dur={1261 - 1027 - 8} lines={[
+      <Sequence name="caption: World Games" from={868 + 8} durationInFrames={1102 - 868 - 8}>
+        <LowerThird dur={1102 - 868 - 8} lines={[
           { text: "WAKO WORLD GAMES CHAMPION", size: 44, weight: 900, color: GOLD },
         ]} />
       </Sequence>
-      <Sequence name="caption: titles" from={1261 + 6} durationInFrames={1477 - 1261 - 6}>
-        <LowerThird dur={1477 - 1261 - 6} lines={[
+      <Sequence name="caption: titles" from={1102 + 6} durationInFrames={1318 - 1102 - 6}>
+        <LowerThird dur={1318 - 1102 - 6} lines={[
           { text: "2× EUROPEAN CHAMPION  |  3× WORLD SILVER MEDALIST", size: 40, weight: 900 },
         ]} />
       </Sequence>
