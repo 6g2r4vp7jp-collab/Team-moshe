@@ -18,6 +18,7 @@ import { Combos17, COMBOS17_TOTAL } from "./Combos17";
 import { Combos18, COMBOS18_TOTAL } from "./Combos18";
 import { Combos19, COMBOS19_TOTAL } from "./Combos19";
 import { Combos20, COMBOS20_TOTAL } from "./Combos20";
+import { Combos21, COMBOS21_TOTAL } from "./Combos21";
 import { Reel, TOTAL } from "./Reel";
 
 export const RemotionRoot: React.FC = () => (
@@ -42,5 +43,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CombosReel18" component={Combos18} durationInFrames={COMBOS18_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="CombosReel19" component={Combos19} durationInFrames={COMBOS19_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="CombosReel20" component={Combos20} durationInFrames={COMBOS20_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="CombosReel21" component={Combos21} durationInFrames={COMBOS21_TOTAL} fps={30} width={1080} height={1920} />
   </>
 );
