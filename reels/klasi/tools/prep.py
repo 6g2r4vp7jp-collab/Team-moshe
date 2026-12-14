@@ -1,6 +1,6 @@
 # Cut each combo from the 4K HLG iPhone originals to 1080x1920 SDR 30fps, crop centred on the fighters.
 import json, subprocess, sys, numpy as np, os
-RAW='/tmp/claude-0/klasi'; MOT='/tmp/claude-0/klp'
+RAW=os.environ.get('RAW','/tmp/claude-0/klasi'); MOT=os.environ.get('MOT','/tmp/claude-0/klp')
 TM="zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0:peak=4,zscale=t=bt709:m=bt709:r=tv:f=lanczos:w=1080:h=1920"
 P=json.load(open(sys.argv[1])); only=sys.argv[2:]
 def crop(src,a,b):
@@ -14,7 +14,7 @@ os.makedirs('clips',exist_ok=True)
 for c in P:
     if only and c['id'] not in only: continue
     d=c['b']-c['a']; cr=crop(c['src'],c['a'],c['b'])
-    subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-ss",str(c['a']),"-i",f"{RAW}/{c['src']}.MOV","-t",f"{d:.3f}","-map","0:v:0","-map","0:a:0",
+    subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-ss",str(c['a']),"-i",f"{RAW}/{c["src"]}.{os.environ.get("EXT","MOV")}","-t",f"{d:.3f}","-map","0:v:0","-map","0:a:0",
       "-vf",f"fps=30,{cr},{TM},eq=contrast=1.05:saturation=1.08,format=yuv420p","-c:v","libx264","-preset","fast","-crf","16",
       "-color_primaries","bt709","-color_trc","bt709","-colorspace","bt709","-c:a","aac","-b:a","256k","-ar","48000",f"clips/{c['id']}.mp4"],check=True)
     print(c['id'],cr,flush=True)

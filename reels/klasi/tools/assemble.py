@@ -1,6 +1,6 @@
 # Concatenate the chosen clips (hard cuts, 15ms audio fades at each joint) and do the final encode.
 import json, subprocess, sys
-O=json.load(open('tools/order.json')); out=sys.argv[1]
+out=sys.argv[1]; O=json.load(open(sys.argv[2] if len(sys.argv)>2 else 'tools/order.json'))
 inp=[];fl=[]
 for i,c in enumerate(O):
     inp+=["-i",f"clips/{c}.mp4"]
