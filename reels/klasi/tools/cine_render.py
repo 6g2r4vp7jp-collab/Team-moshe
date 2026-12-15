@@ -19,6 +19,7 @@ def render(cl,outdir,flash=False):
         S=f"gte(it,{th})*lt(it,{th}+0.25)*exp(-(it-{th})/0.07)"
         xt.append(f"{amp}*{S}*sin((it-{th})*95)"); yt.append(f"{amp*0.6:.1f}*{S}*cos((it-{th})*80)")
     Z="1+min(0.11,"+("+".join(zt) if zt else "0")+")"
+    if os.environ.get('STILL'): Z="1"; xt=[]; yt=[]
     DX="+".join(xt) if xt else "0"; DY="+".join(yt) if yt else "0"
     sc=f"{outdir}/{cl['id']}.cmd"
     with open(sc,'w') as f:
