@@ -36,7 +36,7 @@ def path(src,a,b):
     else:
         cx=ocx; ux0,ux1,uy0,uy1=o[0],o[2],o[1],o[3]
     uw=np.percentile(ux1-ux0,85); uh=np.percentile(uy1-uy0,85)
-    w=float(np.clip(max(uw*1.02,uh*1.35*9/16),1080,1300)); w=int(w)//2*2; h=int(w*16/9)//2*2
+    TF=float(os.environ.get("TIGHT","1")); w=float(np.clip(max(uw*1.02*TF,uh*1.35*9/16*TF),1080,1300)); w=int(w)//2*2; h=int(w*16/9)//2*2
     cy=(uy0+uy1)/2-0.10*h
     t30=np.arange(a,b,1/30)
     X=np.interp(t30,t10,gauss(cx,2.5)); Yc=np.interp(t30,t10,gauss(cy,3))
